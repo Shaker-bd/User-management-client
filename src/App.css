@@ -1,0 +1,7 @@
+#root {
+  display: flex;
+  flex-direction: column; /* optional */
+  align-items: center; /* centers horizontally */
+  justify-content: center; /* centers vertically */
+  height: 100vh;
+}
